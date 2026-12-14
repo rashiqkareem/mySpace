@@ -1,0 +1,380 @@
+:root {
+  --g: #3b6a2c;       
+  --g2: #274a1c;    
+  --sage: #a8c08a;   
+  --mint: #e9f2dd;    
+  --cream: #f8f6ee;   
+
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--cream);
+  color: #222;
+  padding-top: 74px;   
+}
+
+
+.navbar {
+  background: rgba(248, 246, 238, 0.94);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+}
+.brand {
+  font-weight: 700;
+  font-size: 1.45rem;
+:root {
+  --g: #3b6a2c;
+  --g2: #274a1c;
+  --sage: #a8c08a;
+  --mint: #e9f2dd;
+  --cream: #f8f6ee;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--cream);
+  color: #222;
+  padding-top: 74px;
+}
+
+.navbar {
+  background: rgba(248, 246, 238, 0.94);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.45rem;
+  color: var(--g);
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #333;
+}
+
+.nav-link.active {
+  color: var(--g);
+}
+
+.btn-green {
+  background: var(--g);
+  color: #fff;
+  border-radius: 50px;
+  padding: 9px 26px;
+  border: 0;
+  font-weight: 500;
+}
+
+.btn-green:hover {
+  background: var(--g2);
+  color: #fff;
+}
+
+.hero {
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(20, 40, 15, 0.8), rgba(20, 40, 15, 0.2)),
+    url(https://assets.architecturaldigest.in/photos/6a0e9b1431e44618e5629ebf/master/w_1600%2Cc_limit/MAR04842.jpeg) center / cover;
+}
+
+.chip {
+  background: rgba(255, 255, 255, 0.18);
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+}
+
+.about-img {
+  width: 100%;
+  border: 10px solid #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.mintbg {
+  background: var(--mint);
+}
+
+.pcard {
+  border: 0;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.25s;
+}
+
+.pcard:hover {
+  transform: translateY(-6px);
+}
+
+.pcard img {
+  height: 230px;
+  object-fit: cover;
+}
+
+#main {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+.thumb {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.thumb:hover {
+  outline: 3px solid var(--g);
+}
+
+.pro-hero {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.pro-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(20, 40, 15, 0.85), rgba(20, 40, 15, 0) 60%);
+  pointer-events: none;
+}
+
+.pro-hero-text {
+  position: absolute;
+  left: 30px;
+  bottom: 24px;
+  z-index: 2;
+  color: #fff;
+}
+
+.stat {
+  background: #fff;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.stat i {
+  font-size: 1.5rem;
+  color: var(--g);
+}
+
+.stat small {
+  display: block;
+  color: #777;
+  margin-top: 4px;
+}
+
+.stat b {
+  display: block;
+  font-size: 1.05rem;
+}
+
+.box {
+  background: #fff;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-control,
+.form-select {
+  border-radius: 14px;
+  padding: 11px 16px;
+}
+
+footer {
+  background: var(--g2);
+  color: #cfe0c0;
+}
+
+footer a {
+  color: #cfe0c0;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  #main {
+    height: 280px;
+  }
+
+  .pro-hero-text {
+    left: 18px;
+    bottom: 14px;
+  }
+}
+
+  color: var(--g) ;
+}
+.nav-link {
+  font-weight: 500;
+  color: #333 ;
+}
+.nav-link.active {
+  color: var(--g) ;
+}
+
+.btn-green {
+  background: var(--g);
+  color: #fff;
+  border-radius: 50px;
+  padding: 9px 26px;
+  border: 0;
+  font-weight: 500;
+}
+.btn-green:hover {
+  background: var(--g2);
+  color: #fff;
+}
+
+.hero {
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(20, 40, 15, 0.8), rgba(20, 40, 15, 0.2)),
+    url(https://assets.architecturaldigest.in/photos/6a0e9b1431e44618e5629ebf/master/w_1600%2Cc_limit/MAR04842.jpeg) center / cover;
+}
+.chip {
+  background: rgba(255, 255, 255, 0.18);
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+}
+
+
+.about-img {
+  width: 100%;
+  border: 10px solid #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+.mintbg {
+  background: var(--mint);
+}
+
+
+.pcard {
+  border: 0;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.25s;
+}
+.pcard:hover {
+  transform: translateY(-6px);
+}
+.pcard img {
+  height: 230px;
+  object-fit: cover;
+}
+
+
+#main {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.thumb {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 14px;
+  cursor: pointer;
+}
+.thumb:hover {
+  outline: 3px solid var(--g);
+}
+
+
+.pro-hero {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.pro-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(20, 40, 15, 0.85), rgba(20, 40, 15, 0) 60%);
+  pointer-events: none;
+}
+.pro-hero-text {
+  position: absolute;
+  left: 30px;
+  bottom: 24px;
+  z-index: 2;
+  color: #fff;
+}
+
+
+.stat {
+  background: #fff;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+.stat i {
+  font-size: 1.5rem;
+  color: var(--g);
+}
+.stat small {
+  display: block;
+  color: #777;
+  margin-top: 4px;
+}
+.stat b {
+  display: block;
+  font-size: 1.05rem;
+}
+
+
+.box {
+  background: #fff;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+.form-control,
+.form-select {
+  border-radius: 14px;
+  padding: 11px 16px;
+}
+
+
+footer {
+  background: var(--g2);
+  color: #cfe0c0;
+}
+footer a {
+  color: #cfe0c0;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #fff;
+}
+
+
+@media (max-width: 768px) {
+  #main { height: 280px; }
+  .pro-hero-text { left: 18px; bottom: 14px; }
+}
